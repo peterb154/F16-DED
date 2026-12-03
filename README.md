@@ -69,3 +69,7 @@ See [case/](case/) for stl files. Print at normal 20% infill, no supports. Its a
    2. create a virtual environment `python -m venv venv`
    3. run `venv\Scripts\python Nexus.pyw`
 3. Fly the F16 in DCS and enjoythe DED
+
+# License
+
+MIT, except `docs/7-1.jpg` and `docs/8-1.jpg`, which are display datasheet pages and are not covered.
